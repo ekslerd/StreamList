@@ -1,0 +1,39 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.placeholder-page {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.placeholder-page .placeholder-icon {
+  font-size: 3rem;
+  color: #38bdf8;
+  margin-bottom: 0.75rem;
+}
+
+.placeholder-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  color: #f8fafc;
+}
+
+.placeholder-page p {
+  color: #94a3b8;
+  font-size: 1rem;
+}

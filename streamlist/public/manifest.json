@@ -1,0 +1,8 @@
+{
+  "short_name": "StreamList",
+  "name": "EZTechMovie StreamList",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
